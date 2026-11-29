@@ -113,19 +113,12 @@
   margin-top: .32rem;
 }
 
-.history-projects {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.history-projects li {
-  padding-block: .85rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.history-projects + h3 {
-  margin-top: 1.5rem;
+.history-note {
+  max-width: 72ch;
+  margin-top: .9rem;
+  color: var(--muted);
+  font-size: .875rem;
+  word-break: keep-all;
 }
 
 .history-return {

@@ -29,6 +29,10 @@ a:focus-visible, [tabindex]:focus-visible { outline: 3px solid #268b7d; outline-
 .nav nav { display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; font-size: .875rem; }
 .nav nav a { display: inline-flex; align-items: center; min-height: 30px; }
 .nav a:hover { color: var(--teal); }
+.profile-menu-group { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .32rem; }
+.profile-menu-group span { color: var(--muted); }
+.profile-menu-group [aria-current] { color: var(--teal); }
+.profile-menu-group a { white-space: nowrap; }
 .hero { background: var(--tint); border-bottom: 1px solid var(--line); }
 .hero-layout { display: grid; grid-template-columns: 1.6fr 1fr; align-items: end; gap: clamp(1.5rem, 5vw, 5rem); padding-block: clamp(3rem, 9vw, 7.5rem); }
 .eyebrow { color: var(--teal); text-transform: uppercase; }

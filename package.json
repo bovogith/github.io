@@ -2,6 +2,7 @@
   "name": "profile-share",
   "private": true,
   "scripts": {
+    "invite:60d": "node scripts/create-invite.mjs 60",
     "predev": "node scripts/prepare-assets.mjs",
     "dev": "wrangler dev",
     "predeploy": "node scripts/prepare-assets.mjs",

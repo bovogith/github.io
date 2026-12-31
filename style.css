@@ -2,11 +2,11 @@
   color-scheme: light;
   --paper: #f6f7f9;
   --white: #fff;
-  --ink: #162639;
-  --muted: #4c5b6c;
+  --ink: #252a2e;
+  --muted: #485057;
   --line: #d8dfe6;
-  --teal: #076859;
-  --tint: #edf5f3;
+  --teal: #365c56;
+  --tint: #f0f3f2;
   font-family: system-ui, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
 }
 * { box-sizing: border-box; }
@@ -34,10 +34,10 @@ a:focus-visible, [tabindex]:focus-visible { outline: 3px solid #268b7d; outline-
 .profile-menu-group [aria-current] { color: var(--teal); }
 .profile-menu-group a { white-space: nowrap; }
 .hero { background: var(--tint); border-bottom: 1px solid var(--line); }
-.hero-layout { display: grid; grid-template-columns: 1.6fr 1fr; align-items: end; gap: clamp(1.5rem, 5vw, 5rem); padding-block: clamp(3rem, 9vw, 7.5rem); }
+.hero-layout { display: grid; grid-template-columns: 1.6fr 1fr; align-items: end; gap: clamp(1.5rem, 5vw, 5rem); padding-block: clamp(2.25rem, 5vw, 4.25rem); }
 .eyebrow { color: var(--teal); text-transform: uppercase; }
-h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); letter-spacing: -.04em; margin-block: .25em .18em; }
-.hero-title { font-size: clamp(1.22rem, 2.75vw, 2rem); font-weight: 700; line-height: 1.4; word-break: keep-all; }
+h1 { font-size: clamp(1.8rem, 1.5rem + 1.2vw, 2.4rem); font-weight: 650; letter-spacing: -.025em; margin-block: .25em .18em; }
+.hero-title { font-size: clamp(1.05rem, 1rem + .55vw, 1.35rem); font-weight: 600; line-height: 1.4; word-break: keep-all; }
 .hero-desc { margin-top: .8rem; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.8rem; }
 .button { display: inline-flex; gap: .8rem; align-items: center; padding: .65rem .95rem; border: 1px solid #9dbeb7; border-radius: 5px; background: #dbede7; color: var(--teal); text-decoration: none; font-size: .88rem; font-weight: 700; }
@@ -45,12 +45,12 @@ h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); letter-spacing: -.04em; margin-block
 .button:hover { background: #cde6de; }
 .hero-aside { border-top: 1px solid #9dbeb7; padding-top: 1.25rem; color: var(--muted); font-size: .89rem; }
 .hero-aside p + p { margin-top: .3rem; }
-.hero-aside .years { font-size: clamp(1.65rem, 3vw, 2.6rem); line-height: 1.15; font-weight: 800; color: var(--ink); letter-spacing: -.04em; margin-top: .55rem; }
+.hero-aside .years { font-size: clamp(1.25rem, 1rem + 1vw, 1.65rem); line-height: 1.25; font-weight: 650; color: var(--ink); letter-spacing: -.04em; margin-top: .55rem; }
 .hero-aside .years-label { margin-bottom: .9rem; }
 .section { padding-block: clamp(2.5rem, 5.5vw, 4.4rem); border-bottom: 1px solid var(--line); }
 .section-head { margin-bottom: 1.45rem; }
-h2 { margin-top: .45rem; font-size: clamp(1.65rem, 4.6vw, 2.55rem); letter-spacing: -.055em; }
-h3 { font-size: 1.08rem; }
+h2 { margin-top: .45rem; font-size: clamp(1.3rem, 1.15rem + .8vw, 1.75rem); font-weight: 650; letter-spacing: -.025em; }
+h3 { font-size: 1.04rem; font-weight: 650; }
 .lead { margin-top: .7rem; color: var(--muted); max-width: 76ch; }
 #workflow .lead { max-width: none; }
 #workflow .lead, #workflow .card p {
@@ -119,13 +119,18 @@ figcaption span { margin-right: .45rem; color: var(--teal); }
 }
 @media print {
   @page { margin: 13mm; }
-  body { background: #fff; color: #18212b; font-size: 10pt; }
+  :root { --ink: #171717; --muted: #383838; --teal: #303030; --line: #999; --paper: #fff; --tint: #fff; }
+  body { background: white; color: var(--ink); font-size: 10.5pt; line-height: 1.5; }
+  .button { color: var(--ink); border-color: var(--line); background: transparent; }
+  .hero-aside { border-color: var(--line); }
   .wrap { width: 100%; }
   .skip, .site-header nav, .actions, .footer a { display: none; }
   .hero, .band, .common, thead, figure a { background: transparent; }
   .hero-layout { padding-block: 1rem; gap: 1rem; }
-  h1 { font-size: 32pt; }
-  h2 { font-size: 17pt; }
+  h1 { font-size: 21pt; }
+  h2 { font-size: 15pt; }
+  h3, .hero-title { font-size: 12pt; }
+  .hero-aside .years { font-size: 14pt; }
   .section { padding-block: 1rem; }
   h2, h3, .section-head { break-after: avoid; }
   .card, figure, tr { break-inside: avoid; }

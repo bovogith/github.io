@@ -78,15 +78,29 @@
     </div>
   </section>
   <section class="section wrap" id="projects">
-    <div class="section-head"><p class="eyebrow">AI Projects A</p><h2>로컬 AI 모델 구동 : AI 활용 범위, 성능 체크 프로젝트</h2><p class="lead">임베딩 · 경량 LLM · 의사결정 모델을 실제 서비스의 데이터·로직 계층과 연결</p></div>
-    <div class="grid three">
-      <article class="card"><h3>AiEventTrig</h3><p class="project-type">게임 NPC 의사결정</p><p>게임 엔티티 상태·속성·환경 제약에 따라 자율 행동과 동적 결과를 결정하는 구조를 실험</p><p>게임 AI / NPC &amp; 건물 등의 조건·상태 기반 다양한 동적 전개, 로컬 PC용 AI</p></article>
-      <article class="card"><h3>AiJobSearch</h3><p class="project-type">자연어 채용 매칭</p><p>채용 공고 수집·정규화 및 키워드 선별 후 자연어 요청 임베딩 AI 유사도 매칭을 구현</p><p>검색 / SQLite·임베딩·LLM API</p></article>
-      <article class="card"><h3>LandMaru</h3><p class="project-type">AI 토지 검색</p><p>토지 분산 매물의 수집·저장과 자연어 질의를 구조적 검색 조건으로 변환하는 기능 개발</p><p>웹 스크래핑 (AI 도입 전) / 자연어 검색 / DB</p></article>
-    </div><p class="common">공통 기반: Node.js, Rust, Ollama-cpp, 로컬 모델 실행, Embeddinggemma-2, Qwen3-Embedding, TF</p>
+    <div class="section-head">
+      <h2>로컬 AI 프로젝트</h2>
+      <p class="lead">개인 PC에서 실행되는 임베딩 모델을 채용 공고 검색과 게임 NPC의 행동 선택에 적용했습니다.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <h3>AiJobSearch Light</h3>
+        <p class="project-type">내 선호 조건에 맞는 채용 공고 찾기</p>
+        <p>원하는 직무와 업무를 자연어로 입력하면 조건에 맞는 공고를 먼저 추립니다. 로컬 임베딩 모델이 선호 문장과 공고 내용의 의미를 비교해 유사도가 높은 순서로 결과를 보여줍니다.</p>
+        <p>이 매칭은 개인 PC에서 실행되며 외부 LLM API 키 없이 사용할 수 있습니다.</p>
+        <p><a class="button" href="https://github.com/bovogith/AiJobSearchLight-Releases/releases/latest">Windows 버전 다운로드</a></p>
+      </article>
+      <article class="card">
+        <h3>AI NPC</h3>
+        <p class="project-type">게임 규칙 안에서 상황에 맞는 행동 고르기</p>
+        <p>개발자가 가능한 행동과 제약 조건을 정하면, NPC는 자신의 상태와 주변 상황에 맞춰 허용된 행동과 대사 중 하나를 고릅니다. 로컬 임베딩 모델이 현재 상황과 각 후보의 의미를 비교합니다.</p>
+        <p>개인 PC에서 가볍게 동작하는 것을 목표로, 조건 변화에 따라 NPC의 반응이 어떻게 달라지는지 확인하는 테스트 앱과 게임 콘텐츠를 개발하고 있습니다.</p>
+      </article>
+    </div>
+    <div class="band"><h3>LandMaru · AI 토지 검색</h3><p>여러 곳에 흩어진 토지 매물을 수집하고, 자연어로 입력한 요청을 매물 검색 조건으로 변환하는 기능을 개발했습니다.</p></div>
   </section>
   <section class="section wrap" id="game-rd">
-    <div class="section-head"><p class="eyebrow">AI Projects B</p><h2>Game R&amp;D 및 서비스 : 기획,개발,그래픽,서비스 전범위 진행</h2><p class="lead">네트워크 게임 구현, 동적 세계 생성, 심리스 월드, 콘텐츠 도구 제작과 플랫폼 확장 실험</p></div>
+    <div class="section-head"><h2>게임 R&amp;D</h2><p class="lead">네트워크 게임 구현, 동적 세계 생성, 심리스 월드, 콘텐츠 도구 제작과 플랫폼 확장 실험</p></div>
     <div class="grid ">
       <article class="card"><h3>Cosmic Drift · Cosmic Battle</h3><p>무한 우주 항해·채굴·탐사·전투 / 위치·Seed 기반 월드 확정 / 웹 기반 성능 검증</p></article>
       <article class="card"><h3>월드 생성·2.5D 지형 도구</h3><p>월드 구조 생성·편집 / 2D 이미지 기반 2.5D 지형 자동 생성 파이프라인</p></article>
@@ -95,7 +109,7 @@
     </div><p class="common">공통 기반  |  Node.js · TypeScript · Linux · HTML5, Canvas, Tauri</p>
   </section>
   <section class="section wrap" id="web-mvp">
-    <div class="section-head"><p class="eyebrow">AI Projects C</p><h2>웹 서비스, 유틸리티 MVP 개발</h2><p class="lead">설계·구현·DB·API·배포를 연결하는 소규모 독립 개발 실험</p></div>
+    <div class="section-head"><h2>웹 서비스, 유틸리티 MVP 개발</h2><p class="lead">설계·구현·DB·API·배포를 연결하는 소규모 독립 개발 실험</p></div>
     <div class="grid three">
       <article class="card"><h3>VibeBook</h3><p>위치 기반 취향 등록 &amp; 소셜 네트워킹</p><p>Next.js / NestJS</p></article>
       <article class="card"><h3>NowShot</h3><p>현장 사진 실시간 공유, 커뮤니티</p><p>Remix / 웹서비스</p></article>

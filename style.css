@@ -80,6 +80,7 @@ td:first-of-type { width: 31%; }
 .background dl { border-top: 1px solid var(--line); }
 .background dl div { display: grid; grid-template-columns: 7.5rem 1fr; gap: .8rem; padding: .65rem 0; border-bottom: 1px solid var(--line); }
 dt { font-weight: 700; }
+#projects .card figure { margin: 1rem 0; }
 .gallery-label { margin-bottom: .7rem; }
 .gallery + .gallery-label { margin-top: 1.8rem; }
 .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
